@@ -32,7 +32,7 @@ public static class Domains
     public static string GetKeyByAdress(string address)
     {
         if (string.IsNullOrWhiteSpace(address))
-            throw new ArgumentException("Адрес не должен быть пустым.", nameof(address));
+            throw new ArgumentException("The address must not be empty.", nameof(address));
 
         int atIndex = address.IndexOf('@');
 
@@ -41,7 +41,7 @@ public static class Domains
             atIndex != address.LastIndexOf('@'))
         {
             throw new ArgumentException(
-                "Адрес должен содержать один @, имя и домен.",
+                "The address must contain one @ symbol, a name, and a domain.",
                 nameof(address));
         }
 
